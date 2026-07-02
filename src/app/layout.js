@@ -64,6 +64,10 @@ export const metadata = {
       "max-snippet": -1,
     },
   },
+  icons: {
+    icon: "/logo2.png",
+    apple: "/logo2.png",
+  },
 };
 
 export default function RootLayout({ children }) {
